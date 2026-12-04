@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dist/
+cursor_assets/raw/_*.jpg
+.DS_Store
+Thumbs.db

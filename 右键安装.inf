@@ -1,6 +1,5 @@
 [Version]
 signature="$CHICAGO$"
-NaiwaCursors Cursors
 
 [DefaultInstall]
 CopyFiles = Scheme.Cur
@@ -10,7 +9,7 @@ AddReg = Scheme.Reg,Wreg
 Scheme.Cur = 10,"%CUR_DIR%"
 
 [Scheme.Reg]
-HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%Arrow%,%10%\%CUR_DIR%\%Help%,%10%\%CUR_DIR%\%AppStarting%,%10%\%CUR_DIR%\%Wait%,%10%\%CUR_DIR%\%Crosshair%,%10%\%CUR_DIR%\%IBeam%,%10%\%CUR_DIR%\%NWPen%,%10%\%CUR_DIR%\%No%,%10%\%CUR_DIR%\%SizeNS%,%10%\%CUR_DIR%\%SizeWE%,%10%\%CUR_DIR%\%SizeNWSE%,%10%\%CUR_DIR%\%SizeNESW%,%10%\%CUR_DIR%\%SizeAll%,%10%\%CUR_DIR%\%UpArrow%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%Pin%,%10%\%CUR_DIR%\%Person%"
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%normal_select%,%10%\%CUR_DIR%\%help_select%,%10%\%CUR_DIR%\%working_in_background%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%precision_select%,%10%\%CUR_DIR%\%text_select%,%10%\%CUR_DIR%\%handwriting%,%10%\%CUR_DIR%\%unavailable%,%10%\%CUR_DIR%\%vertical_resize%,%10%\%CUR_DIR%\%horizontal_resize%,%10%\%CUR_DIR%\%diagonal_resize_nwse%,%10%\%CUR_DIR%\%diagonal_resize_nesw%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate_select%,%10%\%CUR_DIR%\%link_select%,%10%\%CUR_DIR%\%location_select%,%10%\%CUR_DIR%\%person_select%"
 
 [Wreg]
 HKCU,"Control Panel\Cursors",,0x00020000,"%SCHEME_NAME%"
@@ -53,8 +52,8 @@ HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Runonce\Setup\","",,"rundll32.ex
 "person_select.cur"
 
 [Strings]
-CUR_DIR = "Cursors\NaiwaCursors"
-SCHEME_NAME = "NaiwaCursors"
+CUR_DIR = "Cursors\GugugagaCursors"
+SCHEME_NAME = "GugugagaCursors"
 normal_select = "normal_select.cur"
 help_select = "help_select.cur"
 working_in_background = "working_in_background.cur"

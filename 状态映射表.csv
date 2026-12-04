@@ -1,18 +1,18 @@
-﻿序号,文件名,中文状态,Win11 设置角色,注册表键,参考包短名,图案动作,热点(256基准),.cur大小,Windows加载验证
-1,normal_select.cur,正常选择,Normal select,Arrow,pointer.cur,抱着深灰大箭头,"18,18",368926,通过
-2,text_select.cur,文本选择,Text select,IBeam,beam.cur,抱 I 形光标、托腮思考,"128,128",368926,通过
-3,link_select.cur,链接选择,Link select,Hand,link.cur,伸手指向左上方,"18,18",368926,通过
-4,working_in_background.cur,后台运行,Working in background,AppStarting,working.cur,纯蓝环、捧腹大笑,"77,130",368926,通过
-5,vertical_resize.cur,垂直调整,Vertical resize,SizeNS,vert.cur,攀着上下双向箭头,"128,128",368926,通过
-6,horizontal_resize.cur,水平调整,Horizontal resize,SizeWE,horz.cur,两臂拉开左右双向箭头,"128,128",368926,通过
-7,diagonal_resize_nwse.cur,斜向调整1,Diagonal resize 1,SizeNWSE,dgn1.cur,斜拽 ↖↘ 双向箭头,"128,128",368926,通过
-8,diagonal_resize_nesw.cur,斜向调整2,Diagonal resize 2,SizeNESW,dgn2.cur,斜拽 ↙↗ 双向箭头,"128,128",368926,通过
-9,move.cur,移动,Move,SizeAll,move.cur,张开大手掌（画布抓手）,"128,128",368926,通过
-10,help_select.cur,帮助选择,Help select,Help,help.cur,抱箭头 + 大问号,"18,18",368926,通过
-11,unavailable.cur,不可用,Unavailable,No,unavailable.cur,倒立、红色禁止符,"126,123",368926,通过
-12,busy.cur,忙碌,Busy,Wait,busy.cur,蓝环带时钟指针、捧腹大笑,"75,138",368926,通过
-13,alternate_select.cur,候选选择,Alternative select,UpArrow,alternate.cur,头顶向上箭头,"128,18",368926,通过
-14,precision_select.cur,精确选择,Precision select,Crosshair,precision.cur,戴眼镜抱十字准星,"128,128",368926,通过
-15,handwriting.cur,手写,Pen,NWPen,handwriting.cur,抱着大铅笔,"18,18",368926,通过
-16,location_select.cur,位置选择,Location select,Pin,pin.cur,手形 + 定位针,"125,238",368926,通过
-17,person_select.cur,个人选择,Person select,Person,person.cur,手形 + 小人,"128,128",368926,通过
+﻿序号,文件名,母版文件,中文状态,Win11 设置角色,注册表键,参考包短名,图案动作,热点(256基准),动画建议
+1,normal_select.cur,normal_select.png,正常选择,Normal select,Arrow,pointer.cur,抱着深灰大箭头、呆萌小o嘴,"21,21",静态
+2,text_select.cur,text_select.png,文本选择,Text select,IBeam,beam.cur,抱 I 形光标、小翅托腮思考,"94,128",静态
+3,link_select.cur,link_select.png,链接选择,Link select,Hand,link.cur,元气前倾伸手指向左上方,"42,114",静态
+4,working_in_background.cur,working_in_background.png,后台运行,Working in background,AppStarting,working.cur,蓝环加载圈 + 抱奶瓶眯眼笑,"76,129",建议动画
+5,vertical_resize.cur,vertical_resize.png,垂直调整,Vertical resize,SizeNS,vert.cur,攀着上下双向箭头呆萌仰望,"102,128",静态
+6,horizontal_resize.cur,horizontal_resize.png,水平调整,Horizontal resize,SizeWE,horz.cur,鼓起腮帮子拉开左右双向箭头,"128,128",静态
+7,diagonal_resize_nwse.cur,diagonal_resize_nwse.png,斜向调整1,Diagonal resize 1,SizeNWSE,dgn1.cur,斜拽 ↖↘ 双向箭头,"128,128",静态
+8,diagonal_resize_nesw.cur,diagonal_resize_nesw.png,斜向调整2,Diagonal resize 2,SizeNESW,dgn2.cur,挂在 ↙↗ 双向箭头上晃脚丫,"128,128",静态
+9,move.cur,move.png,移动,Move,SizeAll,move.cur,托举四向十字箭头张手准备搬运,"128,128",静态
+10,help_select.cur,help_select.png,帮助选择,Help select,Help,help.cur,抱箭头 + 大问号、歪头疑惑,"18,21",静态
+11,unavailable.cur,unavailable.png,不可用,Unavailable,No,unavailable.cur,委屈倒立/鼓腮 + 红色禁止符,"128,168",静态
+12,busy.cur,busy.png,忙碌,Busy,Wait,busy.cur,蓝环时钟盘 + 捧腹哈哈大笑,"67,126",建议动画
+13,alternate_select.cur,alternate_select.png,候选选择,Alternative select,UpArrow,alternate.cur,双手高举头顶向上箭头,"128,12",静态
+14,precision_select.cur,precision_select.png,精确选择,Precision select,Crosshair,precision.cur,戴圆框小眼镜认真抱十字准星,"128,176",静态
+15,handwriting.cur,handwriting.png,手写,Pen,NWPen,handwriting.cur,抱着大黄色铅笔认真准备画画,"24,70",静态
+16,location_select.cur,location_select.png,位置选择,Location select,Pin,pin.cur,背小书包抱定位针探险,"165,244",静态
+17,person_select.cur,person_select.png,个人选择,Person select,Person,person.cur,元气挥手 + 小人图标与手形,"128,128",静态
